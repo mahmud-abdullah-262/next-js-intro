@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Next.js App Router",
+    "slug": "nextjs-app-router-guide",
+    "author": "Mahmud Abdullah",
+    "date": "2026-04-01",
+    "category": "Web Development",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "excerpt": "Learn how to use the new App Router in Next.js to build modern web applications.",
+    "content": "Next.js App Router introduces a new paradigm for building applications using React Server Components. It allows better routing, layouts, and data fetching strategies..."
+  },
+  {
+    "id": 2,
+    "title": "Understanding Tailwind CSS for Beginners",
+    "slug": "tailwind-css-basics",
+    "author": "Mahmud Abdullah",
+    "date": "2026-03-28",
+    "category": "Frontend",
+    "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+    "excerpt": "A beginner-friendly guide to mastering Tailwind CSS utility-first framework.",
+    "content": "Tailwind CSS is a utility-first CSS framework that helps you build designs directly in your markup. Instead of writing custom CSS, you use predefined classes..."
+  },
+  {
+    "id": 3,
+    "title": "How to Fix Hydration Errors in Next.js",
+    "slug": "fix-hydration-errors-nextjs",
+    "author": "Mahmud Abdullah",
+    "date": "2026-04-05",
+    "category": "Debugging",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "excerpt": "Common causes of hydration mismatch and how to solve them effectively.",
+    "content": "Hydration errors occur when the server-rendered HTML does not match the client-side React output. This can happen due to dynamic values, browser-only APIs, or external DOM mutations..."
+  },
+  {
+    "id": 4,
+    "title": "Using DaisyUI with Tailwind CSS",
+    "slug": "daisyui-with-tailwind",
+    "author": "Mahmud Abdullah",
+    "date": "2026-04-07",
+    "category": "UI/UX",
+    "image": "https://images.unsplash.com/photo-1559028012-481c04fa702d",
+    "excerpt": "Learn how to quickly build beautiful UI using DaisyUI components.",
+    "content": "DaisyUI is a plugin for Tailwind CSS that provides pre-built components like buttons, cards, modals, and more. It helps speed up development without writing custom styles..."
+  }
+]
