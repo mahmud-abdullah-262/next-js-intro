@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 
+
 async function getBlogs() {
   const res = await fetch("http://localhost:3000/blogData.json", {
     cache: "no-store",
